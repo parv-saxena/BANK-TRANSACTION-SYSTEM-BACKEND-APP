@@ -14,9 +14,9 @@ app.use(cookieParser())
 /**
  * - Routes required
  */
-const authRouter = require("./routes/auth.routes")
-const accountRouter = require("./routes/account.routes")
-const transactionRoutes = require("./routes/transaction.routes")
+const authRouter = require("./src/routes/auth.routes")
+const accountRouter = require("./src/routes/account.routes")
+const transactionRoutes = require("./src/routes/transaction.routes")
 
 /**
  * - Use Routes
